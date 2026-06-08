@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Usuarios Registrados</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<div class="contenedor">
+    <h2>Usuarios Registrados</h2>
+
+    <div id="listaUsuarios"></div>
+
+    <h3>Editar Usuario</h3>
+
+    <input type="text" id="editNombre" placeholder="Nombre">
+    <div class="error-text" id="errorEditNombre"></div>
+
+    <input type="email" id="editCorreo" placeholder="Correo">
+    <div class="error-text" id="errorEditCorreo"></div>
+
+    <input type="text" id="editEdad" placeholder="Edad">
+    <div class="error-text" id="errorEditEdad"></div>
+
+    <button class="registrar" onclick="guardarCambios()">Guardar Cambios</button>
+    <button class="usuarios" onclick="volver()">Volver</button>
+</div>
+
+<!-- 🔥 TOAST -->
+<div id="mensaje" class="mensaje"></div>
+
+<script src="usuarios.js"></script>
+</body>
+</html>
